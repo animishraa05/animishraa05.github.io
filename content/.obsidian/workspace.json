@@ -11,10 +11,13 @@
             "id": "5a45002cbfe6ea8b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "bases",
+              "state": {
+                "file": "watchlist-hub.base",
+                "viewName": "series"
+              },
+              "icon": "lucide-layout-grid",
+              "title": "watchlist-hub"
             }
           }
         ]
@@ -198,7 +201,6 @@
       "obsidian-media-db-plugin:Add new Media DB entry": false,
       "mermaid-tools:Open Mermaid Toolbar": false,
       "omnisearch:Omnisearch": false,
-      "rss-dashboard:RSS dashboard": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -206,7 +208,6 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "smart-second-brain:New chat": false,
       "smart-second-brain:Search notes": false,
